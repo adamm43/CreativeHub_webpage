@@ -1,0 +1,176 @@
+/* 1️ — Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: lightgray;
+    background: whitesmoke;
+    line-height: 1.5;
+}
+
+/* 3 — En-tête */
+header {
+    background: white;
+    color: lightslategray;
+    text-align: center;
+
+}
+
+header h1 {
+    font-size: 3em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 1.2em;
+    font-weight: 300;
+    margin-bottom: 100px;
+}
+
+/* 4 — Navigation */
+nav {
+    background: whitesmoke;
+    text-align: center;
+}
+
+nav a {
+    color: lightslategray;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    padding: 12px 25px;
+}
+
+nav a:hover {
+    color: mediumseagreen;
+    border-bottom: 2px solid mediumseagreen;
+}
+
+/* 5 — Sections générales */
+section {
+    width: 85%;
+    margin: 60px auto;
+    padding: 40px 20px;
+    background: white;
+    border-top: 4px solid mediumseagreen;
+}
+
+/* 6 — Présentation */
+.presentation h2 {
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+.presentation .intro {
+    text-align: center;
+    font-size: 1.1em;
+    color: dimgray;
+}
+
+/* 7 — Portfolio */
+.portfolio h2 {
+    color: black;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    width: 30%;
+    background: ghostwhite;
+    padding: 15px;
+    border: 1px solid lightgray;
+    text-align: center;
+    float: left;
+    margin-right: 3.3333%;
+    min-height: 300px;
+}
+
+/* Supprimer la marge de la 3e carte */
+.card:nth-child(4),
+.card:nth-child(7),
+.card:nth-child(10) {
+    margin-right: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    font-size: 1.3em;
+    color: dimgray;
+}
+
+.card p {
+    color: gray;
+    font-size: 0.95em;
+}
+
+/* Clearfix pour les floats */
+.portfolio::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* 8 — Services */
+.services h2 {
+    color: black;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.services ul {
+    width: 60%;
+    margin: auto;
+    padding-left: 0;
+}
+
+.services li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: darkslategray;
+    padding-left: 20px;
+    position: relative;
+}
+
+.services li::before {
+    content: "✓";
+    color: mediumseagreen;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* 9 — Contact */
+.contact h2 {
+    color: black;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact p {
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 1em;
+    color: dimgray;
+}
+
+/* 10 — Pied de page */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.9em;
+}
